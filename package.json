@@ -1,1 +1,16 @@
-{"dependencies":{"express":"^4.21.2"},"description":"برنامج إدارة عيادة بيطرية - سيرفر مشترك","engines":{"node":">=22"},"main":"server.js","name":"vet-clinic-server","scripts":{"start":"node server.js"},"version":"1.0.0"}
+{
+  "dependencies": {
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  },
+  "description": "برنامج إدارة عيادة بيطرية - سيرفر مشترك",
+  "engines": {
+    "node": ">=22"
+  },
+  "main": "server.js",
+  "name": "vet-clinic-server",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "version": "1.0.0"
+}
